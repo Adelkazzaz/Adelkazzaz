@@ -24,33 +24,16 @@
 
 I'm a **Machine Learning Engineer** focused on the engineering systems around machine learning: developing models, building inference services, packaging workloads, and understanding how models behave in production.
 
-My main interests are:
-
-- **ML systems:** reproducible experiments, model lifecycle, evaluation, and deployment.
-- **MLOps & infrastructure:** containers, CI/CD, orchestration, observability, and cloud platforms.
-- **Computer vision:** real-time detection, efficient inference, and edge-to-cloud workflows.
-- **Backend engineering:** APIs and services that make ML capabilities usable and maintainable.
+## `00` / My main interests are:
 
 ```text
 Engineering principle:
 A model is not a product until its data, evaluation, deployment,
 runtime behavior, and failure modes are understood.
 ```
-
-## `01` / Engineering focus
-
-| Area | What I'm working with |
-| --- | --- |
-| Machine learning | Model development, evaluation, experiment tracking |
-| Computer vision | Object detection, inference optimization, ONNX Runtime |
-| MLOps | Docker, MLflow, CI/CD, model deployment |
-| Cloud & infrastructure | AWS fundamentals, Linux, containers, monitoring |
-| Backend | Python, FastAPI, REST APIs |
-| Systems & tooling | C++, Go, Git, Bash |
-
 ---
 
-## `03` / Technical stack
+## `01` / Technical stack
 
 The badges below represent technologies I've worked with or studied. The depth of experience varies by tool; project repositories are the best place to evaluate implementation.
 
@@ -113,7 +96,7 @@ The badges below represent technologies I've worked with or studied. The depth o
 
 </details>
 
-## `04` / GitHub telemetry
+## `02` / GitHub telemetry
 
 <div align="center">
 
@@ -124,7 +107,7 @@ The badges below represent technologies I've worked with or studied. The depth o
 
 </div>
 
-## `05` / Contact
+## `03` / Contact
 
 ```text
 Have an engineering problem, an interesting project, or an opportunity?
